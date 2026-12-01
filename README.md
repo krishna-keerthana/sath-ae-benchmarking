@@ -53,5 +53,3 @@ NHS England, Monthly A&E Attendances and Emergency Admissions (downloaded 30 Nov
 https://www.england.nhs.uk/statistics/statistical-work-areas/ae-waiting-times-and-activity/
 
 Target: NHS England Medium Term Planning Framework 2026/27 to 2028/29.
-
-I used AI tools to help with some code and proofreading. The analysis, data checks and findings are my own.
