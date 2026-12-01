@@ -7,7 +7,6 @@ An analysis of A&E 4-hour performance at The Shrewsbury and Telford Hospital NHS
 - SaTH saw 44.5% of Type 1 patients within 4 hours over the 12 months, against 60.7% for England. This was the lowest of the five West Midlands trusts compared; Wolverhampton was highest at 64.2%.
 - England improved by about 7 points between January and March 2026 and stayed higher. SaTH rose only in April (49.1%) before returning to 43% to 45%, so the gap with England widened from about 15 points to 16 to 17 points.
 - Around 81% of SaTH's attendances are Type 1, against around 60% for England, so SaTH's all-types figure gets less lift from quicker urgent care attendances. Type 1 is the fairer comparison.
-- [Your 12-hour waits finding here]
 - These figures show the scale of pressure on SaTH's emergency pathway, and why timely, accurate performance reporting matters.
 
 ## Charts
